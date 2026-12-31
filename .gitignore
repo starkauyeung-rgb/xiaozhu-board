@@ -1,0 +1,6 @@
+# 临时采集产物（SQLite 快照与静态 JSON 才是持久化数据）
+board/data/*.csv
+board/data/daily_*.json
+board/data/latest.json
+__pycache__/
+*.pyc

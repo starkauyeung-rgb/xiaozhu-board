@@ -1,0 +1,1312 @@
+[
+ {
+  "key": "lancome_jingchun_eye_20ml_29",
+  "name": "兰蔻菁纯眼霜20ml 效期>370天",
+  "keywords": [
+   "菁纯",
+   "兰蔻菁纯",
+   "菁纯眼霜",
+   "兰蔻菁纯眼霜",
+   "眼霜20ml",
+   "菁纯眼霜20ml",
+   "菁纯眼霜29年",
+   "兰蔻菁纯眼霜20ml",
+   "29年国柜",
+   "兰蔻菁纯眼霜20ml29年",
+   "菁纯眼霜28年",
+   "兰蔻菁纯眼霜20ml28年"
+  ],
+  "must_include": [
+   "菁纯",
+   "眼霜",
+   "20ml"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "price_max": 1000,
+  "category": "long"
+ },
+ {
+  "key": "skinceuticals_age_cream_15ml_28",
+  "name": "修丽可AGE面霜15ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可AGE面霜",
+   "修丽可AGE面霜15ml",
+   "AGE面霜15ml",
+   "修丽可AGE",
+   "修丽可age面霜15ml",
+   "修丽可塑颜紧致面霜15ml",
+   "修丽可",
+   "AGE紧致塑颜面霜15ml"
+  ],
+  "must_include": [
+   "修丽可",
+   "age",
+   "面霜",
+   "15ml"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤",
+  "price_max": 500,
+  "category": "long"
+ },
+ {
+  "key": "lancome_po01_28",
+  "name": "兰蔻持妆粉底液PO01 效期>370天 国柜",
+  "keywords": [
+   "兰蔻po01",
+   "兰蔻po 01",
+   "兰蔻持妆粉底液po01",
+   "兰蔻持妆粉底液po 01",
+   "兰蔻po01国柜",
+   "兰蔻持妆粉底液PO",
+   "兰蔻持妆粉底液po01新版",
+   "兰蔻po01国柜中标"
+  ],
+  "must_include": [
+   "兰蔻",
+   "粉底液"
+  ],
+  "must_regex": [
+   "po\\s*0?1"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|1ml|5ml|10ml|片装|小样|软管|牙膏",
+  "price_max": 500,
+  "category": "long"
+ },
+ {
+  "key": "xlz_xiaoyinsan_40ml",
+  "name": "修丽可小银伞防晒40ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可小银伞40ml",
+   "修丽可小银伞防晒40ml",
+   "小银伞防晒40ml",
+   "臻彩焕亮精华防晒乳小银伞40ml",
+   "修丽可小银伞"
+  ],
+  "must_include": [
+   "修丽可",
+   "小银伞"
+  ],
+  "must_regex": [
+   "(?<![0-9])40\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(3|4|15|30|55)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 600,
+  "category": "long"
+ },
+ {
+  "key": "xlz_xiaoyinsan_15ml",
+  "name": "修丽可小银伞防晒15ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可小银伞15ml",
+   "修丽可小银伞防晒15ml",
+   "小银伞防晒15ml",
+   "臻彩焕亮精华防晒乳小银伞15ml",
+   "修丽可小银伞"
+  ],
+  "must_include": [
+   "修丽可",
+   "小银伞"
+  ],
+  "must_regex": [
+   "(?<![0-9])15\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(3|4|40|55)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 300,
+  "category": "long"
+ },
+ {
+  "key": "xlz_secong_15ml",
+  "name": "修丽可色修精华15ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可色修精华15ml",
+   "色修精华15ml",
+   "修丽可色修精华",
+   "修丽可色修"
+  ],
+  "must_include": [
+   "修丽可",
+   "色修",
+   "精华"
+  ],
+  "must_regex": [
+   "色修精华[^0-9]{0,10}(?<![0-9])15\\s*(?:ml|毫升)|(?<![0-9])15\\s*(?:ml|毫升)[^0-9]{0,10}色修精华"
+  ],
+  "exclude_regex": [
+   "精华水",
+   "(?<![0-9])(4|30|55|95|200)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 400,
+  "category": "long"
+ },
+ {
+  "key": "xlz_age_cream_48ml",
+  "name": "修丽可AGE面霜48ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可AGE面霜48ml",
+   "AGE面霜48ml",
+   "修丽可AGE面霜",
+   "修丽可AGE紧致塑颜面霜"
+  ],
+  "must_include": [
+   "修丽可",
+   "age",
+   "面霜"
+  ],
+  "must_regex": [
+   "(?<![0-9])48\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(3|15|30|60)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 1200,
+  "category": "long"
+ },
+ {
+  "key": "xlz_glow_15ml",
+  "name": "修丽可淡斑发光瓶15ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可发光瓶15ml",
+   "修丽可发光瓶精华15ml",
+   "发光瓶精华15ml",
+   "修丽可淡斑发光瓶",
+   "修丽可发光瓶"
+  ],
+  "must_include": [
+   "修丽可",
+   "发光瓶"
+  ],
+  "must_regex": [
+   "(?<![0-9])15\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|30|55)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 300,
+  "category": "long"
+ },
+ {
+  "key": "xlz_ptiox_30ml",
+  "name": "修丽可肉毒精华(P-TIOX)30ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可肉毒精华30ml",
+   "修丽可P TIOX多肽肉毒抗皱精华30ml",
+   "修丽可PTIOX肉毒精华",
+   "修丽可肉毒精华",
+   "修丽可肉毒"
+  ],
+  "must_include": [
+   "修丽可",
+   "肉毒"
+  ],
+  "must_regex": [
+   "(?<![0-9])30\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|15|50)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 600,
+  "price_min": 150,
+  "category": "long"
+ },
+ {
+  "key": "xlz_purple_rice_30ml",
+  "name": "修丽可紫米精华30ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可紫米精华30ml",
+   "修丽可紫米精华新款二代30ml",
+   "修丽可聚糖多重丰盈精华液30ml",
+   "修丽可紫米精华",
+   "修丽可聚糖多重丰盈"
+  ],
+  "must_include": [
+   "修丽可",
+   "紫米"
+  ],
+  "must_regex": [
+   "(?<![0-9])30\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|15|55)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 700,
+  "category": "long"
+ },
+ {
+  "key": "xlz_purple_rice_15ml",
+  "name": "修丽可紫米精华15ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可紫米精华15ml",
+   "修丽可紫米精华新款二代15ml",
+   "修丽可聚糖多重丰盈精华液15ml",
+   "修丽可紫米精华",
+   "修丽可聚糖多重丰盈"
+  ],
+  "must_include": [
+   "修丽可",
+   "紫米"
+  ],
+  "must_regex": [
+   "(?<![0-9])15\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|30|55)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 500,
+  "category": "long"
+ },
+ {
+  "key": "xlz_b5_serum_15ml",
+  "name": "修丽可B5保湿精华15ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可B5精华15ml",
+   "修丽可B5保湿精华15ml",
+   "修丽可b5密集保湿凝胶15ml",
+   "修丽可B5保湿精华液15ml",
+   "修丽可B5精华"
+  ],
+  "must_include": [
+   "修丽可",
+   "b5",
+   "精华"
+  ],
+  "must_regex": [
+   "(?<![0-9])15\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "面膜",
+   "(?<![0-9])(4|30|55|100)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 400,
+  "category": "long"
+ },
+ {
+  "key": "xlz_age_serum_30ml",
+  "name": "修丽可AGE精华30ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可AGE精华30ml",
+   "修丽可AGE精华液30ml",
+   "修丽可AGE精华",
+   "修丽可AGE精华液"
+  ],
+  "must_include": [
+   "修丽可",
+   "age",
+   "精华"
+  ],
+  "must_regex": [
+   "AGE精华[^0-9]{0,6}(?<![0-9])30\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "精华水",
+   "面霜",
+   "(?<![0-9])(4|15|50|200)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 900,
+  "category": "long"
+ },
+ {
+  "key": "xlz_secong_mask_240ml",
+  "name": "修丽可色修面膜240ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可色修面膜240ml",
+   "修丽可植萃色修面膜240ml",
+   "修丽可色修植萃精华面膜240ml",
+   "修丽可色修面膜"
+  ],
+  "must_include": [
+   "修丽可",
+   "色修",
+   "面膜"
+  ],
+  "must_regex": [
+   "(?<![0-9])240\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|60|75)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 1200,
+  "category": "long"
+ },
+ {
+  "key": "xlz_b5_mask_240ml",
+  "name": "修丽可B5保湿面膜240ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可B5保湿面膜240ml",
+   "修丽可维生素B5保湿面膜240ml",
+   "修丽可B5面膜240ml",
+   "修丽可B5面膜"
+  ],
+  "must_include": [
+   "修丽可",
+   "b5",
+   "面膜"
+  ],
+  "must_regex": [
+   "(?<![0-9])240\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|60|75)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 1200,
+  "category": "long"
+ },
+ {
+  "key": "xlz_rich_cream_480ml",
+  "name": "修丽可丰润面霜480ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可丰润面霜480ml",
+   "修丽可舒柔丰润保湿面霜480ml",
+   "修丽可丰润保湿面霜480ml",
+   "修丽可丰润面霜"
+  ],
+  "must_include": [
+   "修丽可",
+   "丰润",
+   "面霜"
+  ],
+  "must_regex": [
+   "(?<![0-9])480\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|15|30|60|75)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 2000,
+  "category": "long"
+ },
+ {
+  "key": "xlz_rbe_30ml",
+  "name": "修丽可RBE夜间修护精华30ml 效期>370天 国柜",
+  "keywords": [
+   "修丽可RBE30ml",
+   "修丽可RBE精华30ml",
+   "修丽可RBE夜间修护精华30ml",
+   "修丽可夜间肌活紧致精华rbe精华30ml",
+   "修丽可RBE",
+   "修丽可熬夜抗氧瓶30ml"
+  ],
+  "must_include": [
+   "修丽可",
+   "rbe"
+  ],
+  "must_regex": [
+   "(?<![0-9])30\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|15|50)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 900,
+  "category": "long"
+ },
+ {
+  "key": "lancome_xiaobaiguan_30ml",
+  "name": "兰蔻小白管防晒30ml 效期>370天 国柜",
+  "keywords": [
+   "兰蔻小白管",
+   "兰蔻小白管防晒",
+   "小白管防晒30ml",
+   "兰蔻小白管30ml",
+   "兰蔻防晒小白管"
+  ],
+  "must_include": [
+   "兰蔻",
+   "小白管",
+   "防晒"
+  ],
+  "must_regex": [
+   "(?<![0-9])30\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(10|40|50|100|150)\\s*(?:ml|毫升)",
+   "阿玛尼|圣罗兰|YSL|资生堂|安耐晒",
+   "套盒|套装|一拖|一托|小样|中样|替换|精粹水"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税|韩版",
+  "price_max": 600,
+  "category": "long"
+ },
+ {
+  "key": "lancome_shiwoshidian_n10_14g",
+  "name": "兰蔻是我水光气垫N10 14g 效期>370天 国柜",
+  "keywords": [
+   "兰蔻是我气垫",
+   "是我气垫n10",
+   "兰蔻是我气垫n10",
+   "兰蔻气垫n10",
+   "兰蔻是我气垫14g",
+   "兰蔻是我水光气垫",
+   "兰蔻是我三重精华气垫"
+  ],
+  "must_include": [
+   "兰蔻",
+   "是我",
+   "气垫"
+  ],
+  "must_regex": [
+   "(?<![a-z0-9])n\\s*10(?![0-9])"
+  ],
+  "exclude_regex": [
+   "替换|替芯|一正一替|单壳|空壳|粉扑"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 800,
+  "category": "long"
+ },
+ {
+  "key": "lancome_shiwoshidian_n10_replace",
+  "name": "兰蔻是我水光气垫N10替换芯 效期>370天 国柜",
+  "keywords": [
+   "兰蔻是我气垫替换",
+   "是我气垫n10替换",
+   "兰蔻是我水光气垫替换",
+   "兰蔻气垫替换芯",
+   "兰蔻是我气垫替换芯",
+   "兰蔻是我气垫n10替芯",
+   "兰蔻是我替换装"
+  ],
+  "must_include": [
+   "兰蔻",
+   "是我",
+   "气垫",
+   "n10"
+  ],
+  "must_regex": [
+   "替换|替芯"
+  ],
+  "exclude_regex": [
+   "(?<![a-z0-9])(w10|w20|p10|p20|po02|p02)(?![0-9])"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税|无盒|小压",
+  "price_max": 200,
+  "category": "long"
+ },
+ {
+  "key": "xlz_rbe_30ml_27y",
+  "name": "修丽可RBE夜间修护精华30ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可RBE30ml",
+   "修丽可RBE精华30ml",
+   "修丽可RBE夜间修护精华30ml",
+   "修丽可夜间肌活紧致精华rbe精华30ml",
+   "修丽可RBE",
+   "修丽可熬夜抗氧瓶30ml",
+   "修丽可RBE熬夜抗氧瓶夜间精华露30ml"
+  ],
+  "must_include": [
+   "修丽可",
+   "rbe"
+  ],
+  "must_regex": [
+   "(?<![0-9])30\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|15|50)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税|韩免|韩版",
+  "price_max": 900,
+  "category": "near",
+  "max_remaining_days": 370,
+  "allow_unknown_region": true
+ },
+ {
+  "key": "lancome_jingchun_eye_20ml_29_near",
+  "name": "兰蔻菁纯眼霜20ml 临期(≤370天)",
+  "keywords": [
+   "菁纯",
+   "兰蔻菁纯",
+   "菁纯眼霜",
+   "兰蔻菁纯眼霜",
+   "眼霜20ml",
+   "菁纯眼霜20ml",
+   "菁纯眼霜29年",
+   "兰蔻菁纯眼霜20ml",
+   "29年国柜",
+   "兰蔻菁纯眼霜20ml29年",
+   "菁纯眼霜28年",
+   "兰蔻菁纯眼霜20ml28年"
+  ],
+  "must_include": [
+   "菁纯",
+   "眼霜",
+   "20ml"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "price_max": 1000,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "skinceuticals_age_cream_15ml_28_near",
+  "name": "修丽可AGE面霜15ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可AGE面霜",
+   "修丽可AGE面霜15ml",
+   "AGE面霜15ml",
+   "修丽可AGE",
+   "修丽可age面霜15ml",
+   "修丽可塑颜紧致面霜15ml",
+   "修丽可",
+   "AGE紧致塑颜面霜15ml"
+  ],
+  "must_include": [
+   "修丽可",
+   "age",
+   "面霜",
+   "15ml"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤",
+  "price_max": 500,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "lancome_po01_28_near",
+  "name": "兰蔻持妆粉底液PO01 临期(≤370天) 国柜",
+  "keywords": [
+   "兰蔻po01",
+   "兰蔻po 01",
+   "兰蔻持妆粉底液po01",
+   "兰蔻持妆粉底液po 01",
+   "兰蔻po01国柜",
+   "兰蔻持妆粉底液PO",
+   "兰蔻持妆粉底液po01新版",
+   "兰蔻po01国柜中标"
+  ],
+  "must_include": [
+   "兰蔻",
+   "粉底液"
+  ],
+  "must_regex": [
+   "po\\s*0?1"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|1ml|5ml|10ml|片装|小样|软管|牙膏",
+  "price_max": 500,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_xiaoyinsan_40ml_near",
+  "name": "修丽可小银伞防晒40ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可小银伞40ml",
+   "修丽可小银伞防晒40ml",
+   "小银伞防晒40ml",
+   "臻彩焕亮精华防晒乳小银伞40ml",
+   "修丽可小银伞"
+  ],
+  "must_include": [
+   "修丽可",
+   "小银伞"
+  ],
+  "must_regex": [
+   "(?<![0-9])40\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(3|4|15|30|55)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 600,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_xiaoyinsan_15ml_near",
+  "name": "修丽可小银伞防晒15ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可小银伞15ml",
+   "修丽可小银伞防晒15ml",
+   "小银伞防晒15ml",
+   "臻彩焕亮精华防晒乳小银伞15ml",
+   "修丽可小银伞"
+  ],
+  "must_include": [
+   "修丽可",
+   "小银伞"
+  ],
+  "must_regex": [
+   "(?<![0-9])15\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(3|4|40|55)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 300,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_secong_15ml_near",
+  "name": "修丽可色修精华15ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可色修精华15ml",
+   "色修精华15ml",
+   "修丽可色修精华",
+   "修丽可色修"
+  ],
+  "must_include": [
+   "修丽可",
+   "色修",
+   "精华"
+  ],
+  "must_regex": [
+   "色修精华[^0-9]{0,10}(?<![0-9])15\\s*(?:ml|毫升)|(?<![0-9])15\\s*(?:ml|毫升)[^0-9]{0,10}色修精华"
+  ],
+  "exclude_regex": [
+   "精华水",
+   "(?<![0-9])(4|30|55|95|200)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 400,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_age_cream_48ml_near",
+  "name": "修丽可AGE面霜48ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可AGE面霜48ml",
+   "AGE面霜48ml",
+   "修丽可AGE面霜",
+   "修丽可AGE紧致塑颜面霜"
+  ],
+  "must_include": [
+   "修丽可",
+   "age",
+   "面霜"
+  ],
+  "must_regex": [
+   "(?<![0-9])48\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(3|15|30|60)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 1200,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_glow_15ml_near",
+  "name": "修丽可淡斑发光瓶15ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可发光瓶15ml",
+   "修丽可发光瓶精华15ml",
+   "发光瓶精华15ml",
+   "修丽可淡斑发光瓶",
+   "修丽可发光瓶"
+  ],
+  "must_include": [
+   "修丽可",
+   "发光瓶"
+  ],
+  "must_regex": [
+   "(?<![0-9])15\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|30|55)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 300,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_ptiox_30ml_near",
+  "name": "修丽可肉毒精华(P-TIOX)30ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可肉毒精华30ml",
+   "修丽可P TIOX多肽肉毒抗皱精华30ml",
+   "修丽可PTIOX肉毒精华",
+   "修丽可肉毒精华",
+   "修丽可肉毒"
+  ],
+  "must_include": [
+   "修丽可",
+   "肉毒"
+  ],
+  "must_regex": [
+   "(?<![0-9])30\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|15|50)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 600,
+  "price_min": 150,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_purple_rice_30ml_near",
+  "name": "修丽可紫米精华30ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可紫米精华30ml",
+   "修丽可紫米精华新款二代30ml",
+   "修丽可聚糖多重丰盈精华液30ml",
+   "修丽可紫米精华",
+   "修丽可聚糖多重丰盈"
+  ],
+  "must_include": [
+   "修丽可",
+   "紫米"
+  ],
+  "must_regex": [
+   "(?<![0-9])30\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|15|55)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 700,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_purple_rice_15ml_near",
+  "name": "修丽可紫米精华15ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可紫米精华15ml",
+   "修丽可紫米精华新款二代15ml",
+   "修丽可聚糖多重丰盈精华液15ml",
+   "修丽可紫米精华",
+   "修丽可聚糖多重丰盈"
+  ],
+  "must_include": [
+   "修丽可",
+   "紫米"
+  ],
+  "must_regex": [
+   "(?<![0-9])15\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|30|55)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 500,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_b5_serum_15ml_near",
+  "name": "修丽可B5保湿精华15ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可B5精华15ml",
+   "修丽可B5保湿精华15ml",
+   "修丽可b5密集保湿凝胶15ml",
+   "修丽可B5保湿精华液15ml",
+   "修丽可B5精华"
+  ],
+  "must_include": [
+   "修丽可",
+   "b5",
+   "精华"
+  ],
+  "must_regex": [
+   "(?<![0-9])15\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "面膜",
+   "(?<![0-9])(4|30|55|100)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 400,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_age_serum_30ml_near",
+  "name": "修丽可AGE精华30ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可AGE精华30ml",
+   "修丽可AGE精华液30ml",
+   "修丽可AGE精华",
+   "修丽可AGE精华液"
+  ],
+  "must_include": [
+   "修丽可",
+   "age",
+   "精华"
+  ],
+  "must_regex": [
+   "AGE精华[^0-9]{0,6}(?<![0-9])30\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "精华水",
+   "面霜",
+   "(?<![0-9])(4|15|50|200)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 900,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_secong_mask_240ml_near",
+  "name": "修丽可色修面膜240ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可色修面膜240ml",
+   "修丽可植萃色修面膜240ml",
+   "修丽可色修植萃精华面膜240ml",
+   "修丽可色修面膜"
+  ],
+  "must_include": [
+   "修丽可",
+   "色修",
+   "面膜"
+  ],
+  "must_regex": [
+   "(?<![0-9])240\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|60|75)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 1200,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_b5_mask_240ml_near",
+  "name": "修丽可B5保湿面膜240ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可B5保湿面膜240ml",
+   "修丽可维生素B5保湿面膜240ml",
+   "修丽可B5面膜240ml",
+   "修丽可B5面膜"
+  ],
+  "must_include": [
+   "修丽可",
+   "b5",
+   "面膜"
+  ],
+  "must_regex": [
+   "(?<![0-9])240\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|60|75)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 1200,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "xlz_rich_cream_480ml_near",
+  "name": "修丽可丰润面霜480ml 临期(≤370天) 国柜",
+  "keywords": [
+   "修丽可丰润面霜480ml",
+   "修丽可舒柔丰润保湿面霜480ml",
+   "修丽可丰润保湿面霜480ml",
+   "修丽可丰润面霜"
+  ],
+  "must_include": [
+   "修丽可",
+   "丰润",
+   "面霜"
+  ],
+  "must_regex": [
+   "(?<![0-9])480\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(4|15|30|60|75)\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 2000,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "lancome_xiaobaiguan_30ml_near",
+  "name": "兰蔻小白管防晒30ml 临期(≤370天) 国柜",
+  "keywords": [
+   "兰蔻小白管",
+   "兰蔻小白管防晒",
+   "小白管防晒30ml",
+   "兰蔻小白管30ml",
+   "兰蔻防晒小白管"
+  ],
+  "must_include": [
+   "兰蔻",
+   "小白管",
+   "防晒"
+  ],
+  "must_regex": [
+   "(?<![0-9])30\\s*(?:ml|毫升)"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])(10|40|50|100|150)\\s*(?:ml|毫升)",
+   "阿玛尼|圣罗兰|YSL|资生堂|安耐晒",
+   "套盒|套装|一拖|一托|小样|中样|替换|精粹水"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税|韩版",
+  "price_max": 600,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "lancome_shiwoshidian_n10_14g_near",
+  "name": "兰蔻是我水光气垫N10 14g 临期(≤370天) 国柜",
+  "keywords": [
+   "兰蔻是我气垫",
+   "是我气垫n10",
+   "兰蔻是我气垫n10",
+   "兰蔻气垫n10",
+   "兰蔻是我气垫14g",
+   "兰蔻是我水光气垫",
+   "兰蔻是我三重精华气垫"
+  ],
+  "must_include": [
+   "兰蔻",
+   "是我",
+   "气垫"
+  ],
+  "must_regex": [
+   "(?<![a-z0-9])n\\s*10(?![0-9])"
+  ],
+  "exclude_regex": [
+   "替换|替芯|一正一替|单壳|空壳|粉扑"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税",
+  "price_max": 800,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "lancome_shiwoshidian_n10_replace_near",
+  "name": "兰蔻是我水光气垫N10替换芯 临期(≤370天) 国柜",
+  "keywords": [
+   "兰蔻是我气垫替换",
+   "是我气垫n10替换",
+   "兰蔻是我水光气垫替换",
+   "兰蔻气垫替换芯",
+   "兰蔻是我气垫替换芯",
+   "兰蔻是我气垫n10替芯",
+   "兰蔻是我替换装"
+  ],
+  "must_include": [
+   "兰蔻",
+   "是我",
+   "气垫",
+   "n10"
+  ],
+  "must_regex": [
+   "替换|替芯"
+  ],
+  "exclude_regex": [
+   "(?<![a-z0-9])(w10|w20|p10|p20|po02|p02)(?![0-9])"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税|无盒|小压",
+  "price_max": 200,
+  "category": "near",
+  "max_remaining_days": 370
+ },
+ {
+  "key": "lancome_lip_glaze_312",
+  "name": "兰蔻菁纯小蛮腰唇釉312 效期>370天 国柜",
+  "keywords": [
+   "兰蔻唇釉312",
+   "唇釉312",
+   "兰蔻312唇釉",
+   "兰蔻菁纯唇釉312",
+   "兰蔻小蛮腰唇釉312",
+   "兰蔻菁纯裸唇釉粉金小蛮腰唇釉312",
+   "兰蔻菁纯小蛮腰唇釉312",
+   "兰蔻312",
+   "兰蔻唇釉"
+  ],
+  "must_include": [
+   "兰蔻",
+   "312",
+   "唇釉"
+  ],
+  "must_regex": [
+   "(?<![0-9])312(?![0-9])"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])3\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "min_remaining_days": 370,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|临期|开封|划痕|压伤|一般贸易|港版|美版|免税|韩免|无标|无盒",
+  "price_max": 300,
+  "category": "long"
+ },
+ {
+  "key": "lancome_lip_glaze_312_near",
+  "name": "兰蔻菁纯小蛮腰唇釉312 临期(≤370天) 国柜",
+  "keywords": [
+   "兰蔻唇釉312",
+   "唇釉312",
+   "兰蔻312唇釉",
+   "兰蔻菁纯唇釉312",
+   "兰蔻小蛮腰唇釉312",
+   "兰蔻菁纯裸唇釉粉金小蛮腰唇釉312",
+   "兰蔻菁纯小蛮腰唇釉312",
+   "兰蔻312",
+   "兰蔻唇釉"
+  ],
+  "must_include": [
+   "兰蔻",
+   "312",
+   "唇釉"
+  ],
+  "must_regex": [
+   "(?<![0-9])312(?![0-9])"
+  ],
+  "exclude_regex": [
+   "(?<![0-9])3\\s*(?:ml|毫升)",
+   "小样",
+   "中样",
+   "套拆"
+  ],
+  "pattern": "(20\\d{2})\\s*年|(?<!\\d)\\d{2}\\s*年|(20\\d{2})[.\\-/]\\d{1,2}",
+  "expiry_month_if_year_only": 6,
+  "region_pattern": "国柜|国内专柜|中标|专柜|源码|旗舰店",
+  "exclude_pattern": "压盒|微压|掉漆|微裂|压损|破损|微瑕|瑕疵|开封|划痕|压伤|一般贸易|港版|美版|免税|韩免|无标|无盒",
+  "price_max": 300,
+  "category": "near",
+  "max_remaining_days": 370
+ }
+]
