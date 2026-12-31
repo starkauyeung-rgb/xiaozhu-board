@@ -12,7 +12,7 @@ if HERE not in sys.path:
 import db_store  # noqa: E402
 
 ROOT = db_store.ROOT
-SITE = os.path.join(ROOT, "site")
+SITE = os.path.join(ROOT, "docs")
 DATA = os.path.join(SITE, "data")
 HIST_DIR = os.path.join(DATA, "history")
 DETAIL_DIR = os.path.join(DATA, "detail")
