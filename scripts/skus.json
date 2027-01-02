@@ -25,7 +25,10 @@
   "expiry_month_if_year_only": 6,
   "min_remaining_days": 370,
   "price_max": 1000,
-  "category": "long"
+  "category": "long",
+  "exclude_regex": [
+   "驭时"
+  ]
  },
  {
   "key": "skinceuticals_age_cream_15ml_28",
@@ -679,7 +682,10 @@
   "expiry_month_if_year_only": 6,
   "price_max": 1000,
   "category": "near",
-  "max_remaining_days": 370
+  "max_remaining_days": 370,
+  "exclude_regex": [
+   "驭时"
+  ]
  },
  {
   "key": "skinceuticals_age_cream_15ml_28_near",
