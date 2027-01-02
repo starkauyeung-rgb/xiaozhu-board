@@ -133,7 +133,7 @@
   .card-foot{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:4px;margin-top:2px;font-size:10px;color:var(--sub);line-height:1.15}
   .foot-left{display:flex;align-items:center;gap:5px;flex-wrap:nowrap;min-width:0;white-space:nowrap;overflow:hidden}
   .dewu-btn{border:1px solid var(--line);background:#f8fafc;color:var(--brand);border-radius:5px;
-            padding:0 4px;font:inherit;font-size:9.5px;line-height:15px;cursor:pointer;white-space:nowrap}
+            padding:0 4px;font:inherit;font-size:9.5px;line-height:15px;cursor:default;white-space:nowrap}
   .go{color:var(--brand);font-weight:600;border:0;background:none;padding:0;font:inherit;font-size:10px;cursor:pointer;white-space:nowrap;width:38px;text-align:right}
   .notes-toggle{border:1px solid var(--line);background:#f8fafc;color:var(--sub);border-radius:5px;
                 padding:0 4px;font:inherit;font-size:9.5px;line-height:15px;cursor:pointer;white-space:nowrap;
@@ -210,14 +210,14 @@
     <div class="top"><h1>小猪当日报价看板</h1><span class="date" id="todayTag"></span></div>
     <p class="meta" id="meta"></p>
     <div class="toolbar">
-      <label class="switch"><input type="checkbox" id="sortToggle"><span class="slider"></span><span class="switch-txt">调整顺序</span></label>
+      <label class="switch" hidden><input type="checkbox" id="sortToggle"><span class="slider"></span><span class="switch-txt">调整顺序</span></label>
       <label class="switch"><input type="checkbox" id="dewuSortToggle"><span class="slider"></span><span class="switch-txt">得物速度排序</span></label>
       <span class="sort-tip" id="sortTip" hidden>输入 3 位序号后点「保存顺序」</span>
       <button class="save-order" id="saveOrderBtn" type="button" hidden>保存顺序</button>
     </div>
     <div class="cards" id="cards"></div>
     <div class="bundles" id="bundles" hidden>
-      <button class="new-bundle" id="newBundleBtn" type="button">＋ 新建套组</button>
+      <button class="new-bundle" id="newBundleBtn" type="button" hidden>＋ 新建套组</button>
       <div id="bundleList"></div>
     </div>
     <nav class="nav-bar" id="navBar">
@@ -417,9 +417,8 @@
 
       var foot = el("div","card-foot");
       var fl = el("div","foot-left");
-      var dewu = el("button","dewu-btn", s.dewu_days ? ("得物每 " + Number(s.dewu_days).toFixed(1) + " 天销售 100 单位") : "得物周期待设置");
-      dewu.type = "button"; dewu.title = "点击设置或修改（需密码）";
-      dewu.addEventListener("click", function(){ openDewu(s); });
+      var dewu = el("span","dewu-btn", s.dewu_days ? ("得物每 " + Number(s.dewu_days).toFixed(1) + " 天销售 100 单位") : "得物周期待设置");
+      dewu.title = "得物周期由助手统一维护";
       fl.appendChild(dewu);
       foot.appendChild(fl);
 
@@ -531,9 +530,6 @@
       diff.textContent = diffText(v);
     }
     row.appendChild(diff);
-    var del = el("button","del","删除"); del.type = "button";
-    del.addEventListener("click", function(){ askDelete(n.id); });
-    row.appendChild(del);
     return row;
   }
 
@@ -542,7 +538,7 @@
     var open = !!state.notesOpen[s.key];
     var h = el("button","notes-toggle");
     h.type = "button";
-    h.title = "成交记录备忘" + (s.notes.length ? "（共 " + s.notes.length + " 条）" : "（可匿名添加）");
+    h.title = "成交记录备忘" + (s.notes.length ? "（共 " + s.notes.length + " 条）" : "（暂无，可在对话中让助手添加）");
     var lab = el("span","");
     lab.appendChild(el("b","","最优报价"));
     lab.appendChild(el("span","best-val", bestDiffText(s)));
@@ -562,7 +558,7 @@
 
     var list = el("div","note-list");
     if (!s.notes.length){
-      list.appendChild(el("div","empty","暂无成交记录，可在下方添加"));
+      list.appendChild(el("div","empty","暂无成交记录，需要添加请告知助手"));
     } else {
       s.notes.slice(0, 6).forEach(function(n){ list.appendChild(noteRow(n, s.modes)); });
       if (s.notes.length > 6){
@@ -575,35 +571,6 @@
       }
     }
     body.appendChild(list);
-
-    var add = el("div","add-grid");
-    var d = el("input"); d.type = "date"; d.value = nowDate(); d.setAttribute("aria-label","成交日期");
-    var b = el("input"); b.type = "text"; b.maxLength = 60; b.placeholder = "成交人"; b.setAttribute("aria-label","成交人");
-    var q = el("input"); q.type = "number"; q.step = "1"; q.min = "1"; q.placeholder = "数量"; q.setAttribute("aria-label","数量");
-    var p = el("input"); p.type = "number"; p.step = "0.01"; p.min = "0.01"; p.placeholder = "单价"; p.setAttribute("aria-label","单价");
-    var btn = el("button","add-btn","添加"); btn.type = "button";
-    var msg = el("div","msg");
-    btn.addEventListener("click", function(){
-      var dealDate = d.value || "", buyer = b.value.trim(), qty = num(q.value), price = num(p.value);
-      if (!dealDate || qty === null || qty <= 0 || price === null || price <= 0){
-        msg.className = "msg err"; msg.textContent = "请填写成交日期、数量和单价"; return;
-      }
-      btn.disabled = true; btn.textContent = "提交中";
-      api("/api/notes", {method:"POST", body: JSON.stringify({sku_key:s.key, deal_time:dealDate, buyer:buyer, qty:qty, price:price})})
-        .then(function(res){
-          s.notes = sortNotes(s.notes.concat([res.note]));
-          b.value = ""; q.value = ""; p.value = ""; d.value = nowDate();
-          msg.className = "msg ok"; msg.textContent = "已记录";
-          renderCards();
-        })
-        .catch(function(e){
-          msg.className = "msg err"; msg.textContent = e.message || "添加失败";
-          btn.disabled = false; btn.textContent = "添加";
-        });
-    });
-    add.appendChild(d); add.appendChild(b); add.appendChild(q); add.appendChild(p); add.appendChild(btn);
-    body.appendChild(add);
-    body.appendChild(msg);
     return { toggle: h, body: body };
   }
 
@@ -741,7 +708,7 @@
     var host = $("bundleList");
     host.textContent = "";
     if (!state.bundles.length){
-      host.appendChild(el("div","empty","暂无套组，点上方「＋ 新建套组」创建"));
+      host.appendChild(el("div","empty","暂无套组，需要创建请告知助手"));
       return;
     }
     var map = {};
@@ -750,15 +717,6 @@
       var card = el("div","bundle-card");
       var head = el("div","bc-head");
       head.appendChild(el("span","bc-name", b.name));
-      var del = el("button","bc-del","删除"); del.type = "button";
-      del.addEventListener("click", function(){
-        if (!window.confirm("确定删除套组「" + b.name + "」吗？")) return;
-        api("/api/bundles/" + b.id, {method:"DELETE"}).then(function(){
-          state.bundles = state.bundles.filter(function(x){ return x.id !== b.id; });
-          renderBundles();
-        }).catch(function(e){ $("meta").textContent = "删除失败：" + e.message; });
-      });
-      head.appendChild(del);
       card.appendChild(head);
       var total = 0, missing = 0;
       (b.items || []).forEach(function(it){
